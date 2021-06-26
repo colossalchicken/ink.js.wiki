@@ -1,5 +1,3 @@
-# Welcome to the ink.js wiki!
-
 To use ink, add this script to your HTML:
 
      <script src="https://coolprofessor.github.io/ink.js/ink.min.js" > </script>
