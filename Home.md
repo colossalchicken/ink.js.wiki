@@ -15,6 +15,7 @@ To add a character, create an object with its properties.
  		x: 0,
  		y:0,
     };
+[character properties](https://github.com/coolprofessor/ink.js/wiki/Character-properties)
 
 <br>
  
