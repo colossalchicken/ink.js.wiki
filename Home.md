@@ -35,5 +35,3 @@ Finally, to add functionality, use the forever function to repeat the code indef
 	}
 
 <br>
-
-[character properties]()  -  [i-o]()
