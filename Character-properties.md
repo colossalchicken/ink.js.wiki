@@ -19,9 +19,18 @@
 **position**
 - This specifies the position relative to the top left corner of the window.
 
-- Input: number, null
+- Input: number, none
 
 - Example: `x:0, y: 23`
+
+ <br>
+
+**width/height**
+- This specifies the width/height of the character (in pixels).
+
+- Input: number, none
+
+- Example: `width: 60, height: 23`
 
  <br>
 
