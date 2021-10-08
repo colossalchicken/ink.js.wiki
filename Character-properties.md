@@ -43,12 +43,12 @@
 
 <br>
 
-**onclick, onmouseover**
+**onclick, onmouseover, mousedown, mouseup**
 - These functions will be declared when the mouse clicks or moves on the character.
 
 - Input: function
 
-- Example: `onclick: function(){}` `onmouseover: function(){}`
+- Example: `onclick: function(){}`
 
 <br>
 
@@ -70,8 +70,8 @@
 
 <br>
 
-**background-color**
-- This changes the background  color of the character (CSS)
+**background**
+- This changes the background of the character (CSS)
 
 - Input: string holding CSS color
 
