@@ -1,38 +1,35 @@
-# Welcome to the ink.js wiki!
-
+Ink.js is an object-oriented tool for creating online apps and games. It is simple, and does not require any installation.
+<br><br>
 To use ink, add this script to your HTML:
 
-     <script src="https://coolprofessor.github.io/ink.js/ink.min.js" > </script>
+     <script src="https://ink.js.org/ink.min.js" > </script>
 
-<br>
-
+<hr><br>
 To add a character, create an object with its properties.
 
     Banana = {
     	type: "image",
-		source: "banana.jpg",
+		source: "https://ink.js.org/demo/banana.jpg",
  		width: 25,
  		x: 0,
  		y:0,
     };
+
+<br>
+
+> Ink.js only notices an object if it has a `type` or `contents` property. 
+
 [character properties](https://github.com/coolprofessor/ink.js/wiki/Character-properties)
 
 <br>
- 
-Next, add it's name to the layer list to tell the computer to render it.
 
-    layerList = [ Banana ];
-
-> layerList tells in what order characters overlap. If an object is not listed here, it will be ignored and can be used normally.
-
-<br>
-
-Finally, to add functionality, use the forever function to repeat the code indefinitely.
-
+To add functionality, use the forever function to repeat the code indefinitely.
 
 	function forever(){
 		Banana.x = mouse.x;
 		Banana.y = mouse.y;
 	}
+     
+output:
 
-<br>
+> <a href="https://coolprofessor.github.io/ink.js/demo/"><img src="https://ink.js.org/demo/banana.gif" width="150" /></a>
