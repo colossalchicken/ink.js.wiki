@@ -16,6 +16,6 @@ mousedown | func | `mousedown: ()=>{alert('hello!')}`
 mouseup | func | `mouseup: ()=>{alert('bye!')}`
 visible | bool | `vivsible : false`
 color | str | `color: 'blue'` ***(use CSS)***
-backgorund | str | background: 'red' ***(use CSS)***
-rotation | int | rotate: 90
+backgorund | str | `background: 'red'` ***(use CSS)***
+rotation | int | `rotate: 90`
 
