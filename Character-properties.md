@@ -1,88 +1,21 @@
-**type**
-- This specifies the type of character. If the type is an image, add a "source" property including the URL.
+Ink.js reads objects and creates HTML elements out of them. Here are the possible properties.
 
-- Input: "image", "html"
+**type** ***(not required)*** **:** This specifies the type of character. If the type is an image, add a "source" property including the URL.
+<br>**contents:** This is the html code for the character. Example: `contents: "<p>hi</p>"`
 
-- Example: `type: "image"`
+name | input |example
+--- | --- | ---
+x | int | `x: 0`
+y | int | `y: 0`
+width | int | `width: 50`
+height | int | `height: 100`
+selectable|bool| `selctable: false`
+onclick | func | `onclick: ()=>{alert('ouch!')}`
+onmouseover | func | `onmouseover: ()=>{alert('hi!')}`
+mousedown | func | mousedown: ()=>{alert('hello!')}
+mouseup | func | mouseup: ()=>{alert('bye!')}
+visible | bool | vivsible : false
+color | str | color: 'blue' ***(use CSS)***
+backgorund | str | background: 'red' ***(use CSS)***
+rotation | int | rotate: 90
 
-<br>
-
-**contents**
-- This is the html code for the character.
-
-- Input: string, number
-
-- Example: `contents: "<p>hi</p>"`
-
-<br>
-
-**position**
-- This specifies the position relative to the top left corner of the window.
-
-- Input: number, none
-
-- Example: `x:0, y: 23`
-
- <br>
-
-**width/height**
-- This specifies the width/height of the character (in pixels).
-
-- Input: number, none
-
-- Example: `width: 60, height: 23`
-
- <br>
-
-**selectable**
-- This property determines if the character is selectable or not. 
-
-- Input: Boolean
-
-- Example: `selectable: false`
-
-<br>
-
-**onclick, onmouseover, mousedown, mouseup**
-- These functions will be declared when the mouse clicks or moves on the character.
-
-- Input: function
-
-- Example: `onclick: function(){}`
-
-<br>
-
-**visible**
-- This changes the visibility of the character.
-
-- Input: Boolean
-
-- Example: `visible: false`
-
-<br>
-
-**color**
-- This changes the color of the character (CSS)
-
-- Input: string holding CSS color
-
-- Example: `color: "blue"`
-
-<br>
-
-**background**
-- This changes the background of the character (CSS)
-
-- Input: string holding CSS color
-
-- Example: `background: "blue"`
-
-<br>
-
-**Rotation**
-
-- This changes the rotation of the character.
-
-- Input: number
-
-- Example: `rotate: 26`
