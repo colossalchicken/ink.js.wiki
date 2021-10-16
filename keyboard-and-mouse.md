@@ -1,40 +1,25 @@
 The keyboard and mouse are set up in objects, so you can easily access their info.
 
-ex: &nbsp; &nbsp; `coords.x = mouse.x + 50;`
+ex: &nbsp; `coords.x = mouse.x + 50;`
 
-<br>
-
-Here is a list of the mouse and keyboard properties:
-
---- mouse ---
-
-- mouse x and y (number)
-
-	- This is the position of the mouse relative to the window.
-
-- mouse.moved (function variable)
-
-	- This is executed when the mouse is moved.
-
-- mouse.down and mouse.up (function variable)
-
-	- This is executed when the mouse button is pressed or lifted.
-
-- mouse.pressed (boolean)
-
-	- This variable identifies whether the mouse is currently being pressed.
+### mouse
+value | type | example
+--- | --- |---
+x | int | `alert(mouse.x)`
+y | int | `alert(mouse.y)`
+moved | func | `mouse.moved = ()=>{ }`
+up | func | `mouse.up = ()=>{ }`
+down | func | `mouse.down = ()=>{ }`
+pressed | func | `if(mouse.pressed){alert()}`
+cursor | str | `mouse.cursor = 'red'` ***(use CSS)***
+button | int | `mouse.down=()=>{if(button==3){alert()}}`
 
 
-- mouse.cursor (css) (string)
-
-	- Use this to change the CSS value of the cursor.
-
---- keyboard ---
-
-- key.pressed (function variable)
-
-	- This is executed on key press.
-
-- key.name (string)
-
-	- This is the name of the key that is being pressed.
+### Keyboard
+value | type | example
+--- | --- |---
+name | str | `alert(key.name)`
+code | int | `alert(key.code)`
+up | func | `mouse.up = ()=>{ }`
+down | func | `mouse.down = ()=>{ }`
+pressed | func | `if(mouse.pressed){alert()}` &nbsp; &nbsp; &nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  &nbsp; &nbsp; &nbsp;
