@@ -1,6 +1,6 @@
 The keyboard and mouse are set up in objects, so you can easily access their info.
 
-ex: &nbsp; `coords.x = mouse.x + 50;`
+ex: &nbsp; `bob.x = mouse.x + 50;`
 
 ### mouse
 value | type | example
