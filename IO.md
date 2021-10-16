@@ -23,3 +23,12 @@ code | int | `alert(key.code)`
 up | func | `mouse.up = ()=>{ }`
 down | func | `mouse.down = ()=>{ }`
 pressed | func | `if(mouse.pressed){alert()}` &nbsp; &nbsp; &nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  &nbsp; &nbsp; &nbsp;
+
+### page
+value | example
+ --- | ---
+selectable | page.selectable = false
+editable | page.editable = true
+width | w =page.width
+height | h = page.height
+loaded | if(page.loaded){alert()} &nbsp; &nbsp; &nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  &nbsp; &nbsp; &nbsp;
