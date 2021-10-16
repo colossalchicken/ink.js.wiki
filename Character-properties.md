@@ -12,10 +12,10 @@ height | int | `height: 100`
 selectable|bool| `selctable: false`
 onclick | func | `onclick: ()=>{alert('ouch!')}`
 onmouseover | func | `onmouseover: ()=>{alert('hi!')}`
-mousedown | func | mousedown: ()=>{alert('hello!')}
-mouseup | func | mouseup: ()=>{alert('bye!')}
-visible | bool | vivsible : false
-color | str | color: 'blue' ***(use CSS)***
+mousedown | func | `mousedown: ()=>{alert('hello!')}`
+mouseup | func | `mouseup: ()=>{alert('bye!')}`
+visible | bool | `vivsible : false`
+color | str | `color: 'blue'` ***(use CSS)***
 backgorund | str | background: 'red' ***(use CSS)***
 rotation | int | rotate: 90
 
